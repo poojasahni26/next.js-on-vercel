@@ -1,0 +1,33 @@
+/* ...existing code... */
+
+#ProductTable th {
+  background-color: #eaeaea;
+  color: var(--foreground);
+  font-weight: bold;
+  padding: 12px;
+  border-bottom: 2px solid var(--foreground);
+}
+
+#ProductTable td {
+  padding: 10px;
+  border: 1px solid #ddd;
+  transition: background 0.2s;
+}
+
+#ProductTable tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+#ProductTable tr:nth-child(odd) {
+  background-color: #fff;
+}
+
+#ProductTable tr:hover {
+  background-color: #ffe4e1;
+}
+
+#ProductTable {
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+}
+
+/* ...existing code... */
