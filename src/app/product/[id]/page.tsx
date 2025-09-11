@@ -3,9 +3,22 @@ import React, { useEffect, useState } from 'react';
 import { useParams } from 'next/navigation';
 import Link from 'next/link';
 
+// ✅ Define the Product interface to replace `any`
+interface Product {
+  id: number;
+  title: string;
+  category: string;
+  price: number;
+  description: string;
+  image: string;
+  rating: {
+    count: number;
+  };
+}
+
 const ProductDetails = () => {
   const { id } = useParams();
-  const [product, setProduct] = useState<any>(null);
+  const [product, setProduct] = useState<Product | null>(null); // ✅ Use the interface here
 
   useEffect(() => {
     if (id) {

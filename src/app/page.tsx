@@ -1,6 +1,7 @@
 "use client";
 import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
+import Image from 'next/image'; // ✅ Import Next.js Image component
 
 interface Product {
   id: number;
@@ -64,11 +65,13 @@ const HomePage = () => {
           {products.map(product => (
             <tr key={product.id}>
               <td style={{ border: '1px solid #ddd', padding: '8px' }}>
-                <img
+                <Image
                   src={product.image}
                   alt={product.title}
-                  style={{ width: '40px', height: '40px', objectFit: 'contain' }}
-                /> 
+                  width={40}
+                  height={40}
+                  style={{ objectFit: 'contain' }}
+                />
               </td>
               <td style={{ border: '1px solid #ddd', padding: '8px' }}>{product.title}</td>
               <td style={{ border: '1px solid #ddd', padding: '8px' }}>{product.category}</td>
