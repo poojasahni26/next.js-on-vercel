@@ -1,7 +1,7 @@
 "use client";
 import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
-import Image from 'next/image'; // ✅ Import Next.js Image component
+import Image from 'next/image'; // ✅ Optimized image component
 
 interface Product {
   id: number;
